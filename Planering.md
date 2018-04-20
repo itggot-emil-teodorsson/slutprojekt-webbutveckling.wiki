@@ -4,3 +4,5 @@ Jag har tänkt att göra en hemsida för rotfrukter där det finns nyhetsartikla
 * Infosida
 * Receptsida
 * Odlingstipssida
+# Domskript
+Jag kommer att använda javascript till min meny på mobilversionen.
