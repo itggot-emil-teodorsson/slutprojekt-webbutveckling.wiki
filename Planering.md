@@ -5,6 +5,6 @@ Jag har tänkt att göra en hemsida för rotfrukter där det finns nyhetsartikla
 * Receptsida
 * Odlingstipssida
 ##  Domskript
-Jag kommer att använda javascript till min meny på mobilversionen och även animera denna med CSS-transitions.
+Jag kommer att använda javascript till min meny på mobilversionen och även animera denna, och även mina knappar, med CSS-transitions.
 ## Bildbehandling
 Jag kommer att använda mig av lagermasker och kombinera olika fotografiska bilder för att nå ett högre betyg än förra projektet (E).
