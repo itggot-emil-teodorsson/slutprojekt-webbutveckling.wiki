@@ -1,3 +1,13 @@
+# 2018-05-03
+
+## Vad har jag gjort idag?
+Jag har lagt in min logga i headern och jag har gjort en meny där också. Jag har även i princip gjort klart förstasidan, det ända som saknas är photoshoppade bilder till nyhetsartiklarna.
+## Vad har jag lärt mig/vad var svårt?
+Det var lite trixigt att få allt att passa på sidan, men det löste sig tillslut. Jag lärde mig även hur man får sin meny att lägga sig ovanpå andra objekt på sidan.
+## Vad ska jag göra nästa gång?
+Jag ska photoshoppa bilderna till nyhetsartiklarna och, om jag hinner, även börja jobba med nästa delsida.
+
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
