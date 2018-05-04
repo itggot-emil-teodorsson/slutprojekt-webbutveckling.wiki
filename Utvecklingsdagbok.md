@@ -1,3 +1,14 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+Jag har photoshoppat fram nästan alla bilder till mina artiklar. Det saknas bara en till.
+## Vad har jag lärt mig/vad var svårt?
+Vissa bilder var lite krångliga att klippa ur sin bakgrund, men det löste sig tillslut.
+## Vad ska jag göra nästa gång?
+Jag ska photoshoppa klart den sista bilden och sen göra desktopversionen av förstasidan.
+
+
+
 # 2018-05-03
 
 ## Vad har jag gjort idag?
