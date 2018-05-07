@@ -1,3 +1,12 @@
+# 2018-05-07
+
+## Vad har jag gjort idag?
+Jag gjorde klart den sista bilden till artiklarna och började på att göra desktop versionen av index-sidan. Jag hann klart med att anpassa headern och "menyn" och hann påbörja rotfruktslistan lite grand.
+## Vad har jag lärt mig/vad var svårt?
+Det var klurigt att fixa så att jag inte längre hade en hamburger meny, utan att det som låg i menyn istället låg i headern.
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta att anpassa min sida till desktop.
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
