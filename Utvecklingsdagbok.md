@@ -1,3 +1,13 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+Jag har anpassat klar min rotfruktslista och min artikellista och håller på med att fixa med en bakgrundsbild till sidan.
+## Vad har jag lärt mig/vad var svårt?
+Det var lite krångligt att få allt på rätt plats då det är en ganska annorlunda layout från mobilsidan.
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta att fixa med backgrundsbilden och kanske börja på nästa delsida.
+
+
 # 2018-05-07
 
 ## Vad har jag gjort idag?
