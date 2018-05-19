@@ -1,3 +1,13 @@
+# 2018-05-19
+
+## Vad har jag gjort idag?
+Jag blev klar med förstasidan och har börjat smått på nästa sida som är sidan om info om potatisen.
+## Vad har jag lärt mig/vad var svårt?
+Jag tyckte inte att det var något som var särskilt svårt idag.
+## Vad ska jag göra nästa gång?
+Jag ska fortsätta på info-sidan om potatisen.
+
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
