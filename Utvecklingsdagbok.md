@@ -1,3 +1,13 @@
+# 2018-05-20
+
+## Vad har jag gjort idag?
+Jag gjorde klart info-sidan om potatisen, receptsidan och odlingstips-sidan alla för mobilen.
+## Vad har jag lärt mig/vad var svårt?
+Det var klurigt att komma på hur jag skulle få att länken till delsidan jag var på skulle vara svart för att indikera att det är den man är på, eftersom allt är i samma css, men jag löste det genom att döpa deras div till ett annat namn i deras respektive html filer och på så sätt kunna ge dem olika värden ifrån resten av dem när man är på just den sidan.
+## Vad ska jag göra nästa gång?
+Jag ska göra samma sidor fast till desktop.
+
+
 # 2018-05-19
 
 ## Vad har jag gjort idag?
@@ -27,6 +37,7 @@ Det var klurigt att fixa så att jag inte längre hade en hamburger meny, utan a
 ## Vad ska jag göra nästa gång?
 Jag ska fortsätta att anpassa min sida till desktop.
 
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
@@ -35,7 +46,6 @@ Jag har photoshoppat fram nästan alla bilder till mina artiklar. Det saknas bar
 Vissa bilder var lite krångliga att klippa ur sin bakgrund, men det löste sig tillslut.
 ## Vad ska jag göra nästa gång?
 Jag ska photoshoppa klart den sista bilden och sen göra desktopversionen av förstasidan.
-
 
 
 # 2018-05-03
@@ -56,6 +66,7 @@ Jag har börjat på min sida och fått till bas bakgrunden. Jag har även photos
 Det var svårt att få till photoshopbilden men jag lärde mig också mer om Photoshop i och med detta.
 ## Vad ska jag göra nästa gång?
 Jag ska fortsätta med min förstasida.
+
 
 # 2018-04-20
 
