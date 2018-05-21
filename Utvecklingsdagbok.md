@@ -1,3 +1,13 @@
+# 2018-05-21
+
+## Vad har jag gjort idag?
+Jag har gjort så att alla sidor nu även funkar till desktop och lite andra smådetaljer som t.ex lite hoverfunktioner till olika länkar.
+## Vad har jag lärt mig/vad var svårt?
+Det var inget som var direkt svårt den här gången. Det var bara att ändra lite på gridsystemen och vart sakerna låg i dem.
+## Vad ska jag göra nästa gång?
+Jag ska göra så att bilderna funkar till desktop, jag ska försöka hitta lite mer interessanta fonter på google fonts och jag ska även försöka göra ett spritesheet till några av mina bilder.
+
+
 # 2018-05-20
 
 ## Vad har jag gjort idag?
