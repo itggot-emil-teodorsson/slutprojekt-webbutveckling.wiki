@@ -1,3 +1,13 @@
+# 2018-05-22
+
+## Vad har jag gjort idag?
+Jag har gjort så att mina bilder passar i min desktop-version, jag har skapat ett spritesheet till min logga och mitt morots-stjärnsystem och några andra smådetaljer. Detta innebär att jag är klar med min hemsida.
+## Vad har jag lärt mig/vad var svårt?
+Det var lite klurigt att få vissa bilder att passa då de blev alldeles för stretchade när jag ändrade deras storlek i Photoshop. Jag löste dock detta genom att jag ändrade canavas size istället för image size.
+## Vad ska jag göra nästa gång?
+Förhoppningsvis så blir det ingen nästa gång.
+
+
 # 2018-05-21
 
 ## Vad har jag gjort idag?
